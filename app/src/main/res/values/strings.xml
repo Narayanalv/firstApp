@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Test</string>
+    <string name="base_amount">base Amount</string>
+    <string name="tip_amount">Tip Amount</string>
+    <string name="tip_rate">Good</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="bill_amount">Bill Amount</string>
+</resources>
